@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**recueroana/recueroana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Ana Carolina Recuero
 
-Here are some ideas to get you started:
+Quality Engineer | Test Automation | Playwright | APIs | CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou QA Automation Engineer com mais de 10 anos de experiência em Engenharia de Qualidade, apaixonada por automação de testes, arquitetura de frameworks e melhoria contínua.
+
+## Atualmente estudando
+
+- 🚀 IA aplicada à Engenharia de Qualidade
+- 🚀 Testes de Performance
+- 🚀 Testes Mobile
+- 🚀 Arquitetura de Frameworks
